@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obligatorio - AWS Amplify</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Consolas', 'Segoe UI', monospace;
+      background: #0f1115;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(255, 153, 0, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(255, 153, 0, 0.06) 0%, transparent 40%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: #e6e6e6;
+    }
+
+    .card {
+      background: #171a21;
+      border-radius: 12px;
+      max-width: 560px;
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid #2a2e38;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .terminal-bar {
+      background: #1f232d;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid #2a2e38;
+    }
+
+    .dot { width: 11px; height: 11px; border-radius: 50%; }
+    .dot.red { background: #ff5f56; }
+    .dot.yellow { background: #ffbd2e; }
+    .dot.green { background: #27c93f; }
+
+    .terminal-label {
+      margin-left: 10px;
+      font-size: 12px;
+      color: #6b7280;
+      letter-spacing: 0.5px;
+    }
+
+    .card-header {
+      padding: 36px 32px 24px;
+      border-bottom: 1px dashed #2a2e38;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 153, 0, 0.12);
+      border: 1px solid rgba(255, 153, 0, 0.4);
+      color: #ff9900;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 6px;
+      margin-bottom: 18px;
+    }
+
+    .badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: #ff9900;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .card-header h1 {
+      font-size: 24px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.4;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card-body { padding: 28px 32px 32px; }
+
+    .field {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 0;
+      font-size: 14px;
+    }
+
+    .field-label { color: #6b7280; }
+    .field-label::before { content: "$ "; color: #ff9900; }
+
+    .field-value {
+      color: #e6e6e6;
+      font-weight: 600;
+    }
+
+    .deploy-box {
+      margin-top: 24px;
+      background: #10130f;
+      border: 1px solid #2a2e38;
+      border-left: 3px solid #ff9900;
+      border-radius: 6px;
+      padding: 16px 18px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #9ca3af;
+    }
+
+    .deploy-box .line { display: flex; align-items: center; gap: 8px; }
+    .ok { color: #27c93f; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="terminal-bar">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+      <span class="terminal-label">amplify-deploy — bash</span>
+    </div>
+    <div class="card-header">
+      <span class="badge">AWS Amplify · CI/CD</span>
+      <h1>Taller de Despliegue de Aplicaciones</h1>
+    </div>
+    <div class="card-body">
+      <div class="field"><span class="field-label">nombre</span><span class="field-value">Benjamin Petre</span></div>
+      <div class="field"><span class="field-label">estudiante</span><span class="field-value">310714</span></div>
+      <div class="field"><span class="field-label">grupo</span><span class="field-value">M1.5B</span></div>
+      <div class="field"><span class="field-label">origen</span><span class="field-value">GitHub → Amplify</span></div>
+      <div class="deploy-box">
+        <div class="line"><span class="ok">✓</span> Build completed</div>
+        <div class="line"><span class="ok">✓</span> Deploy completed</div>
+        <div class="line"><span class="ok">✓</span> Verify completed</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
